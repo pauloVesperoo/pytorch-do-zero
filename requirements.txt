@@ -1,0 +1,9 @@
+# O PyTorch NAO esta aqui de proposito: a versao depende da placa de video.
+#   AMD (ROCm, WSL): rode setup/setup_wsl.sh
+#   NVIDIA ou CPU:   veja https://pytorch.org/get-started/locally/
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
+kagglehub

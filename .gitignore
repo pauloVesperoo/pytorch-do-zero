@@ -1,0 +1,20 @@
+# Ambiente Python
+ia-env/
+.venv/
+__pycache__/
+*.pyc
+
+# Dados baixados (grandes e reproduziveis: os scripts baixam de novo)
+dados/
+
+# Modelos treinados e saidas (grandes; cada um gera rodando o treino)
+resultados/*.pt
+resultados/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
