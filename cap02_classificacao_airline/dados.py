@@ -56,22 +56,6 @@ def preparar(df):
     return X, y
 
 
-def preparar_novos(df_novo, colunas, scaler):
-    """
-    Prepara passageiros NOVOS (sem a coluna satisfaction) exatamente como no treino.
-    Usa as colunas e o scaler SALVOS do treino, nunca recalculados: se o scaler fosse
-    refeito com 3 passageiros, a media e o desvio seriam outros e a rede receberia lixo.
-    """
-    df = df_novo.copy()
-    df["Arrival Delay in Minutes"] = df["Arrival Delay in Minutes"].fillna(df["Departure Delay in Minutes"])
-    df[COLS_ATRASO] = np.log1p(df[COLS_ATRASO])
-    X = pd.get_dummies(df, columns=COLS_CATEGORICAS, dtype=float)
-    # reindex: garante as mesmas 27 colunas, na mesma ordem. Se um passageiro novo
-    # nao tem, por exemplo, "Class_Eco Plus", a coluna e criada com 0
-    X = X.reindex(columns=colunas, fill_value=0.0)
-    return scaler.transform(X.values)
-
-
 # ---------------------------------------------------------------------
 # 3. Dividir e padronizar
 # ---------------------------------------------------------------------
