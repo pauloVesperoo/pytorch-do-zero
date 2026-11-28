@@ -1,0 +1,18 @@
+{
+ "teste_limiar_050": {
+  "limiar": 0.5,
+  "acuracia": 0.9646340211477261,
+  "precisao": 0.9719558091538182,
+  "recall": 0.9458884688090737,
+  "f1": 0.9587449853302198
+ },
+ "teste_auc": 0.9954268208990205,
+ "limiar_escolhido_na_validacao": 0.52,
+ "teste_limiar_escolhido": {
+  "limiar": 0.52,
+  "acuracia": 0.9647880094446155,
+  "precisao": 0.9731143552311435,
+  "recall": 0.9450614366729678,
+  "f1": 0.9588827619275953
+ }
+}
